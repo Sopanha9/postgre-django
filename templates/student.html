@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Student Scores</title>
+    <link rel="stylesheet" href="{% static 'css/student.css' %}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Scores</h1>
+      <p class="total">Total Students: {{ students|length }}</p>
+
+      <div class="student-list">
+        {% for student in students %}
+        <div class="student-card">
+          <div class="student-info">
+            {{ student.name }} — Score: {{ student.Score }}
+          </div>
+          <div
+            class="score {% if student.Score >= 80 %} excellent {% elif student.Score >= 60 %} good {% else %} needs-improvement {% endif %}"
+           >
+            {% if student.Score >= 80 %} Excellent {% elif student.Score >= 60 %} Good {% else %} Needs Improvement {% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </body>
+</html>

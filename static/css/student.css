@@ -1,0 +1,74 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  font-size: 48px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.total {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.student-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 25px 30px;
+  border-left: 5px solid #007bff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.student-info {
+  font-size: 24px;
+  color: #333;
+}
+
+.score {
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 18px;
+
+}
+
+.score.excellent {
+  background-color: #ffd700;
+  color: #333;
+}
+
+.score.good {
+  background-color: #28a745;
+  color: white;
+}
+
+.score.needs-improvement {
+  background-color: #dc3545;
+  color: white;
+}
